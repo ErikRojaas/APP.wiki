@@ -1,1 +1,1 @@
-Welcome to the APP wiki!
+Benvingut a la nostra Wiki!
