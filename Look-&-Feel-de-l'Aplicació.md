@@ -13,4 +13,9 @@ Títols / Botons, Vermell: #CC0000
 <ul><li><strong>Títols</strong>: Color vermell, mida gran per destacar seccions importants.</li><li><strong>Text del cos</strong>: Color blanc per garantir llegibilitat sobre fons fosc.</li><li><strong>Links i botons</strong>: Color vermell per mantenir la consistència amb el color d'accent i destacar elements interactius.</li></ul><h2>Disseny Responsiu</h2><p>L'aplicació està dissenyada per adaptar-se a diferents resolucions, des d'ordinadors d'escriptori fins a dispositius mòbils. Els elements s'ajusten per millorar l'experiència d'usuari segons el dispositiu.</p><h3>Recomanacions per a Escriptori</h3><ul><li><strong>Marges laterals</strong>: 10% de l'ample total de la pantalla.</li><li><strong>Amplada màxima del contenidor</strong>: 1200px per evitar que el contingut sigui massa ample i comprometi la llegibilitat.</li><li><strong>Botons</strong>: Mida mínima de 40x40px per facilitar la interacció.</li></ul><h3>Recomanacions per a Mòbil</h3><ul><li><strong>Marges laterals</strong>: 5% de l'ample total de la pantalla per maximitzar l'espai de contingut.</li><li><strong>Botons</strong>: Mida mínima de 44x44px per facilitar l'ús tàctil.</li><li><strong>Línia de text</strong>: Màxim de 70 caràcters per línia per mantenir una bona llegibilitat en pantalles petites.</li></ul>
 
 
+
+
 ![](https://media.discordapp.net/attachments/1303805553285398639/1305967731392385086/diagramaAppBar.drawio.png?ex=6734f4ba&is=6733a33a&hm=ee5f2a6c64d1cbeab007ee11baad3e058a8378387144077b5ce4191eaecaf9aa&=&format=webp&quality=lossless&width=441&height=606)
+
+
+![](https://media.discordapp.net/attachments/1303805553285398639/1305967749452926996/desktop.drawio.png?ex=6734f4bf&is=6733a33f&hm=f7546a73f16c946b79d9a5fc4a73a1290f6687acf8a7d01dd410b66179e7a484&=&format=webp&quality=lossless&width=164&height=606)
